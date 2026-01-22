@@ -1,0 +1,27 @@
+{
+  "name": "fieldcontrol-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "MVP - Integração Field Control + WhatsApp via Evolution API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "init-db": "node src/database/init.js"
+  },
+  "keywords": [
+    "fieldcontrol",
+    "whatsapp",
+    "evolution-api",
+    "webhook"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "better-sqlite3": "^9.2.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "node-cron": "^3.0.3",
+    "openai": "^6.16.0"
+  }
+}

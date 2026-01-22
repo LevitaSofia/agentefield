@@ -1,0 +1,26 @@
+# Arquivos sensíveis
+.env
+*.log
+*.pid
+
+# Node modules
+node_modules/
+
+# Banco de dados
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Temporários
+tmp/
+temp/
+*.tmp
+
+# Testes
+test_*.sh
+check_*.js
